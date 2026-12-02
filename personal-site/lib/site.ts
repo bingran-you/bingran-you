@@ -29,10 +29,10 @@ export const PERSON_SUMMARY = [
 
 export const SOCIALS = [
   { label: "X", href: "https://x.com/bingran_bry" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/bingran-you/" },
   { label: "GitHub", href: "https://github.com/bingran-you" },
   {
     label: "Google Scholar",
     href: "https://scholar.google.com/citations?user=ZJdz2UkAAAAJ&hl=en",
   },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/bingran-you/" },
 ] as const;

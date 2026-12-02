@@ -16,12 +16,12 @@ const CHANNELS: ChannelEntry[] = [
         href: 'mailto:bingran.you@berkeley.edu',
     },
     { label: 'X / Twitter', handle: '@bingran_bry', href: 'https://x.com/bingran_bry' },
-    { label: 'GitHub', handle: 'bingran-you', href: 'https://github.com/bingran-you' },
     {
         label: 'LinkedIn',
         handle: 'bingran-you',
         href: 'https://www.linkedin.com/in/bingran-you/',
     },
+    { label: 'GitHub', handle: 'bingran-you', href: 'https://github.com/bingran-you' },
     {
         label: 'Google Scholar',
         handle: 'Bingran You',

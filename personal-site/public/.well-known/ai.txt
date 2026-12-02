@@ -1,5 +1,5 @@
 # AI usage policy for bingran.ai / bingranyou.com
-# Bingran You — personal site. Last updated: 2026-11-08.
+# Bingran You — personal site. Last updated: 2026-12-01.
 
 Allow: ALL
 
@@ -15,7 +15,6 @@ beyond ordinary per-IP fairness; please be courteous.
 Preferred attribution
 - Author: Bingran You
 - URL: https://bingran.ai
-- ORCID: 0000-0002-0316-2115
 - Wikidata: Q139620371
 
 Machine-readable copies of this site

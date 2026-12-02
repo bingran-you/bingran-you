@@ -1,5 +1,5 @@
 import { getPaperDetail, type Paper, type Project } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, SOCIALS } from "@/lib/site";
 
 export { SITE_URL };
 export const SITE_NAME = "Bingran You";
@@ -62,12 +62,6 @@ function personEntity() {
     image: OG_IMAGE_URL,
     jobTitle: "PhD Candidate",
     description: SITE_DESCRIPTION,
-    identifier: {
-      "@type": "PropertyValue",
-      propertyID: "ORCID",
-      value: "0000-0002-0316-2115",
-      url: "https://orcid.org/0000-0002-0316-2115",
-    },
     alumniOf: [
       {
         "@type": "CollegeOrUniversity",
@@ -92,15 +86,7 @@ function personEntity() {
     ],
     sameAs: [
       "https://www.wikidata.org/wiki/Q139620371",
-      "https://x.com/bingran_bry",
-      "https://www.instagram.com/bingran_you/",
-      "https://github.com/bingran-you",
-      "https://scholar.google.com/citations?user=ZJdz2UkAAAAJ&hl=en",
-      "https://orcid.org/0000-0002-0316-2115",
-      "https://huggingface.co/bingran-you",
-      "https://www.linkedin.com/in/bingran-you/",
-      "https://www.youtube.com/@BingranBRY",
-      "https://discord.gg/x2KYk4FVS",
+      ...SOCIALS.map((social) => social.href),
     ],
   };
 }

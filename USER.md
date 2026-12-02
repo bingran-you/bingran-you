@@ -55,7 +55,8 @@ _The one you serve. Keep this living and current._
 ## Public Channels
 
 - 𝕏 / Twitter: [@bingran_bry](https://x.com/bingran_bry)
-- Xiaohongshu, Instagram, YouTube, Bilibili, Discord, GitHub, Google Scholar, ORCID, Hugging Face, LinkedIn — links in `personal-site/lib/site.ts` (`SOCIALS`).
+- GitHub, Google Scholar, LinkedIn: links in `personal-site/lib/site.ts` (`SOCIALS`). Since 2026-12-01 bingran.ai links only these and X.
+- Xiaohongshu, Instagram, YouTube, Bilibili, Discord, ORCID, Hugging Face: not on bingran.ai; links in the repository-root `README.md` (Connect).
 
 ---
 

@@ -29,17 +29,10 @@ export const PERSON_SUMMARY = [
 
 export const SOCIALS = [
   { label: "X", href: "https://x.com/bingran_bry" },
-  { label: "Xiaohongshu", href: "https://xhslink.com/m/gFj0Vwr2Ak" },
-  { label: "Instagram", href: "https://www.instagram.com/bingran_you/" },
-  { label: "YouTube", href: "https://www.youtube.com/@BingranBRY" },
-  { label: "Bilibili", href: "https://space.bilibili.com/85906410" },
-  { label: "Discord", href: "https://discord.gg/x2KYk4FVS" },
   { label: "GitHub", href: "https://github.com/bingran-you" },
   {
     label: "Google Scholar",
     href: "https://scholar.google.com/citations?user=ZJdz2UkAAAAJ&hl=en",
   },
-  { label: "ORCID", href: "https://orcid.org/0000-0002-0316-2115" },
-  { label: "Hugging Face", href: "https://huggingface.co/bingran-you" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/bingran-you/" },
 ] as const;

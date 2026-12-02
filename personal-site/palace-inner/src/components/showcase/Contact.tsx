@@ -27,28 +27,6 @@ const CHANNELS: ChannelEntry[] = [
         handle: 'Bingran You',
         href: 'https://scholar.google.com/citations?user=ZJdz2UkAAAAJ&hl=en',
     },
-    {
-        label: 'ORCID',
-        handle: '0000-0002-0316-2115',
-        href: 'https://orcid.org/0000-0002-0316-2115',
-    },
-    {
-        label: 'Hugging Face',
-        handle: 'bingran-you',
-        href: 'https://huggingface.co/bingran-you',
-    },
-    {
-        label: 'YouTube',
-        handle: '@BingranBRY',
-        href: 'https://www.youtube.com/@BingranBRY',
-    },
-    {
-        label: 'Bilibili',
-        handle: '85906410',
-        href: 'https://space.bilibili.com/85906410',
-    },
-    { label: 'Rednote', handle: '小红书', href: 'https://xhslink.com/m/gFj0Vwr2Ak' },
-    { label: 'Discord', handle: 'invite', href: 'https://discord.gg/x2KYk4FVS' },
 ];
 
 const Contact: React.FC<ContactProps> = () => {

@@ -30,6 +30,12 @@
       "We construct <i>BenchShield Trajectories</i>, a human-labeled corpus of 456 adjudicated trajectories from more than 31,000 public agent runs across three benchmarks. Compared with an agentic hackability scanner baseline on the same tasks and model, BenchShield improves full-chain recall from 23–94% to 77–100%, same-vector coverage from 16–56% to 43–78%, and reduces per-task cost by up to 65%. Its runtime analysis achieves 96% accuracy in detecting reward hacking from infrastructure-side evidence."
     ]
   },
+  "feynman-0-flash": {
+    "source": "https://arxiv.org/abs/2612.07814v3",
+    "abstract": [
+      "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for science trained with RL from GLM-5.3-Flash on physicist-written physics research tasks, rewarded only by programmatic tests. Trained on physics alone, it scores above GLM-5.3-Flash on all five benchmarks we ran, including coding on Terminal-Bench 4.0. On Terminal-Bench-Science, it scores 10.0% pass@1 against 4.8%, Artificial Analysis’s published score for GLM-5.3-Flash, and over all its trials, five of the six tasks it solves that our run of GLM-5.3-Flash did not lie outside physics. A case analysis of these tasks points to general research behaviors, such as checking outputs against the task’s criteria and sustained long-horizon effort. Agentic RL on a single, well-specified science is a practical path to improving models across domains. The blog post and model are at benchflow.ai/feynman."
+    ]
+  },
   "multiplexed": {
     "source": "https://arxiv.org/abs/2405.10501v2",
     "abstract": [
@@ -37,9 +43,9 @@
     ]
   },
   "broadband": {
-    "source": "https://arxiv.org/abs/2607.25062v1",
+    "source": "https://arxiv.org/abs/2607.25062v2",
     "abstract": [
-      "Trapped ions provide a high-fidelity platform for quantum information processing, yet delivery of multiple, distinct wavelengths across large networks of interaction zones remains a bottleneck. Conventional free-space light delivery lacks scalability, while on-chip grating couplers suffer from narrow operational bandwidth that increases circuit footprint and optical interfacing complexity. Here we show a broadband photonic integrated circuit capable of addressing individual ions. The circuit combines a planar waveguide lens with a micromirror fabricated using two-photon polymerization at wafer scale. This implementation can address three individual ions from <i>λ</i> = 405 – 880 nm with -27 dB average intensity crosstalk at 5 μm pitch. We trap Ca and Ba ions above such devices, characterize optical crosstalk with barium ions, and demonstrate individual repumping of calcium ions. This monolithic photonic architecture brings broadband addressing in an on-chip modality to trapped-ion technology. More generally, integrating additive manufacturing into quantum devices is poised to unlock expanded design space for implementing novel quantum architectures."
+      "Trapped ions provide a high-fidelity platform for quantum information processing, yet delivery of multiple, distinct wavelengths across large networks of interaction zones remains a bottleneck. Conventional free-space light delivery lacks scalability, while on-chip grating couplers suffer from narrow operational bandwidth that increases circuit footprint and optical interfacing complexity. Here we show a broadband photonic integrated circuit capable of addressing individual ion locations. The circuit combines a planar waveguide lens with a micromirror fabricated using two-photon polymerization at wafer scale. Optical characterization demonstrates three individual addressing spots from <i>λ</i> = 405 – 880 nm with -25 dB average intensity crosstalk at 5 μm pitch. We trap Ca above the mirror to demonstrate preferential repumping and utilize Ba ions to characterize optical crosstalk far away from the mirror. Charging of the dielectric and silicon structures currently limits a full experimental demonstration of the devices’ capabilities but could be mitigated in future designs. This monolithic photonic architecture could bring broadband addressing in an on-chip modality to trapped-ion technology. More broadly, combining additive manufacturing with established quantum device fabrication techniques could open new possibilities for implementing advanced quantum architectures."
     ]
   },
   "printed-trap": {

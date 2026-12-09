@@ -68,8 +68,9 @@ describe("papers", () => {
   });
 
   // From each paper's own note on equal contribution. Agents’ Last Exam,
-  // BenchShield, the Ramsey test and the adjoint paper name no co-first
-  // authors; the stars of Agents’ Last Exam mark its core contributors.
+  // BenchShield, Feynman-0 Flash, the Ramsey test and the adjoint paper name
+  // no co-first authors; the stars of Agents’ Last Exam mark its core
+  // contributors.
   it("marks the co-first authors of each paper", () => {
     const marked = Object.fromEntries(
       papers.map((paper) => [
@@ -82,6 +83,7 @@ describe("papers", () => {
       "agents-last-exam": 0,
       clawsbench: 2,
       benchshield: 0,
+      "feynman-0-flash": 0,
       frontierphysics: 4,
       "printed-trap": 2,
       ramsey: 0,

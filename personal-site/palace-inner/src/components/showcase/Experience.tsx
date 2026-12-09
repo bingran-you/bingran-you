@@ -68,13 +68,18 @@ const PAPERS = [
         href: 'https://arxiv.org/abs/2609.11028',
     },
     {
+        venue: 'arXiv',
+        title: 'Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks',
+        href: 'https://arxiv.org/abs/2612.07814',
+    },
+    {
         venue: 'Phys. Rev. Applied',
         title: 'Temporally multiplexed ion-photon quantum interface via fast ion-chain transport',
         href: 'https://doi.org/10.1103/ppm8-8kx5',
     },
     {
         venue: 'arXiv',
-        title: 'A broadband, individually addressing two- and three-dimensional photonic integrated circuit for trapped-ion qubit control',
+        title: 'A broadband, individually addressable 2D-3D photonic integrated circuit for trapped-ion qubit control',
         href: 'https://arxiv.org/abs/2607.25062',
     },
     {

@@ -10,7 +10,7 @@
 
 /* SITE */
 
-   Last update:  2026/12/01
+   Last update:  2026/12/09
    Standards:    HTML5, TypeScript
    Components:   Next.js 16, React 19
    Hosting:      Vercel

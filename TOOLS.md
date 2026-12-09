@@ -49,6 +49,7 @@ Other disk traps to know about on this machine:
 - **Docker `buildx` cache never expires.** One pass of `kywch/smolclaws-base` (Claude Code sandbox) left 21G of build cache sitting for 7 weeks. After any sandbox / dev-container work, run `docker builder prune -a -f`. If you genuinely don't use Docker, reset the disk image from Docker Desktop → Settings → Resources.
 - **`~/Library/Application Support/Claude/vm_bundles/claudevm.bundle/` is ~10G.** That's the Claude **desktop app**'s sandbox VM, not the CLI. CLI does not depend on it — safe to delete if Bingran isn't using the desktop sandbox feature.
 - **WeChat (`~/Library/Containers/com.tencent.xinWeChat`) grows ~10–20G/month** from group chat attachments. Cleaned only via the WeChat app's storage panel — never touch the container directly.
+- **iCloud Drive and OneDrive (`~/Library/Mobile Documents/`, `~/Library/CloudStorage/`) are mostly online-only placeholders, hundreds of GB of them.** Opening one (hash, `unzip -l`, `tar -t`, `zipfile`) downloads it. Bulk scans must match names only for dataless files: `ls -lO` shows `dataless`; in Python, skip `os.stat(p).st_flags & 0x40000000`. To undo an accidental download, `brctl evict <path>` works for iCloud only; OneDrive needs `FileManager.default.evictUbiquitousItem(at:)` (a few lines of Swift, built with `swiftc`), since `fileproviderctl` has no evict command.
 
 ## Agent trajectory storage (Windows box)
 

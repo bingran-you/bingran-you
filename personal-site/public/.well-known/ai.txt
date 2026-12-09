@@ -1,5 +1,5 @@
 # AI usage policy for bingran.ai / bingranyou.com
-# Bingran You — personal site. Last updated: 2026-12-01.
+# Bingran You — personal site. Last updated: 2026-12-09.
 
 Allow: ALL
 

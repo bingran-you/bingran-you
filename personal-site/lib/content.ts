@@ -187,6 +187,16 @@ export const papers: Paper[] = [
     track: "ai",
   },
   {
+    slug: "feynman-0-flash",
+    title: "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+    href: "https://arxiv.org/abs/2612.07814",
+    venue: "arXiv",
+    authors: "Li, X., You, B. et al.",
+    reference: { kind: "preprint", year: 2026 },
+    arxiv: "2612.07814",
+    track: "ai",
+  },
+  {
     slug: "multiplexed",
     title:
       "Temporally multiplexed ion-photon quantum interface via fast ion-chain transport",
@@ -207,11 +217,11 @@ export const papers: Paper[] = [
   {
     slug: "broadband",
     title:
-      "A broadband, individually addressing two- and three-dimensional photonic integrated circuit for trapped-ion qubit control",
+      "A broadband, individually addressable 2D-3D photonic integrated circuit for trapped-ion qubit control",
     href: "https://arxiv.org/abs/2607.25062",
     venue: "arXiv",
     authors:
-      "Klawson, D.*, Zhi, Y.*, You, B.*, Bareian, M.*, Mossman, E.* et al.",
+      "Zhi, Y.*, Klawson, D.*, You, B.*, Bareian, M.*, Mossman, E.* et al.",
     reference: { kind: "preprint", year: 2026 },
     arxiv: "2607.25062",
     track: "ion",

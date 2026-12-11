@@ -20,7 +20,7 @@ _The one you serve. Keep this living and current._
 
 ## Primary Stack
 
-- **AI work:** Claude Code + Opus 5.5 **and** Codex + GPT-6-Astra as dual primaries — Claude Code for interactive pair work, Codex for long-horizon autonomous runs. He cares about cache hit rate and cost discipline.
+- **AI work:** Claude Code + Fable 5.2 **and** Codex + GPT-6.3 Astra as dual primaries — Claude Code for interactive pair work, Codex for long-horizon autonomous runs. He cares about cache hit rate and cost discipline.
 - **Ion-trap work:** ARTIQ, laser control, RF engineering, UHV systems.
 
 ## Projects to Know

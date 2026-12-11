@@ -9,8 +9,8 @@ I build reliable AI systems and run trapped-ion experiments in atomic, molecular
 ### How I Build
 
 <p align="center">
-  <img alt="Primary stack: Claude Code + Opus 5.5" src="https://img.shields.io/badge/Primary%20stack-Claude%20Code%20%2B%20Opus%205.5-D97706?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img alt="Primary stack: Codex + GPT-6-Astra" src="https://img.shields.io/badge/Primary%20stack-Codex%20%2B%20GPT--6--Astra-111111?style=for-the-badge&logo=openai&logoColor=white" />
+  <img alt="Primary stack: Claude Code + Fable 5.2" src="https://img.shields.io/badge/Primary%20stack-Claude%20Code%20%2B%20Fable%205.2-D97706?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img alt="Primary stack: Codex + GPT-6.3 Astra" src="https://img.shields.io/badge/Primary%20stack-Codex%20%2B%20GPT--6.3%20Astra-111111?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
 <!-- Token-usage stats temporarily hidden (2026-06-12) pending fresh numbers on the new stack.
